@@ -1,0 +1,98 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Dashboard Background */
+.dashboard {
+    min-height: 95;
+
+    /* Background Fit Fix */
+    background-image: url("../img/bg.jpg");
+  background-size: cover;
+background-position: center;
+
+     /* Centers image */
+    background-repeat: no-repeat;
+
+    display: flex;
+}
+
+
+/* Dark Overlay */
+.overlay {
+    width: 100%;
+    display: flex;
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 230px;
+    background: rgba(0, 0, 0, 0.95);
+    padding: 25px;
+}
+
+.sidebar h2 {
+    color: red;
+    font-size: 26px;
+    margin-bottom: 30px;
+}
+
+.sidebar a {
+    display: block;
+    padding: 12px;
+    margin: 8px 0;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.sidebar a:hover {
+    background: red;
+}
+
+/* Content */
+.content {
+    flex: 1;
+    padding: 40px;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    color: black;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th {
+    background: red;
+    color: white;
+    padding: 12px;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Buttons */
+.btn {
+    padding: 6px 12px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    color: white;
+}
+
+.approve {
+    background: green;
+}
+
+.reject {
+    background: crimson;
+}
